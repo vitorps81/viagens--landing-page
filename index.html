@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agência de Viagem</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="logo" href="#home">MinhaViagem</a>
+
+      <nav class="site-nav" role="navigation" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#minha-viagem">TripMe</a></li>
+          <li><a href="#nos-encontre">MeetUs</a></li>
+          <li><a href="#conselhos">Advice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="banner" aria-label="Banner principal — vilarejo">
+      <div class="banner-overlay">
+        <h1>Descubra o vilarejo dos sonhos</h1>
+        <p>Ruas de pedra, cafés acolhedores e pôr-do-sol inesquecível.</p>
+        <a class="btn-primary" href="#minha-viagem">Ver Pacotes</a>
+      </div>
+    </section>
+
+    <section id="minha-viagem" class="section container" tabindex="-1" aria-labelledby="minha-viagem-title">
+      <h2 id="minha-viagem-title">TripMe — Minha Viagem</h2>
+      <article class="cards">
+        <div class="card">
+          <h3>Pacote Romântico</h3>
+          <p>Fim de semana para casais: pousada charmosa, jantar e passeio guiado.</p>
+          <a class="btn-outline" href="#home">Voltar ao topo</a>
+        </div>
+        <div class="card">
+          <h3>Aventura & Trilhas</h3>
+          <p>Rotas menos conhecidas, mirantes e piqueniques preparados.</p>
+          <a class="btn-outline" href="#home">Voltar ao topo</a>
+        </div>
+        <div class="card">
+          <h3>Cultura Local</h3>
+          <p>Visitas a ateliês, mercado municipal e oficinas artesanais.</p>
+          <a class="btn-outline" href="#home">Voltar ao topo</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="nos-encontre" class="section alt container" tabindex="-1" aria-labelledby="nos-encontre-title">
+      <h2 id="nos-encontre-title">MeetUs — Nos Encontre</h2>
+      <div class="grid">
+        <div>
+          <h3>Endereço</h3>
+          <p>Rua das Flores, 123 — Centro, Vilarejo Encantado</p>
+        </div>
+        <div>
+          <h3>Horários</h3>
+          <p>Seg–Dom: 09:00 — 19:00</p>
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <p>Email: contato@minhaviagem.ex<br/>Telefone: +55 11 91234-5678</p>
+        </div>
+      </div>
+      <a class="link-top" href="#home">Voltar ao topo ↑</a>
+    </section>
+
+    <aside class="section container" id="conselhos" aria-labelledby="conselhos-title">
+      <h2 id="conselhos-title">Advice — Conselhos</h2>
+      <ul class="tips">
+        <li>Leve calçados confortáveis para as ruas de pedra.</li>
+        <li>Visite o mercado local pela manhã para ver o movimento.</li>
+        <li>Respeite horários de descanso e a comunidade local.</li>
+      </ul>
+      <a class="btn-primary" href="#minha-viagem">Explorar pacotes</a>
+    </aside>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> MinhaViagem — Inspirando suas viagens</p>
+      <nav aria-label="Rodapé">
+        <a href="#home">Home</a> · <a href="#conselhos">Conselhos</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
